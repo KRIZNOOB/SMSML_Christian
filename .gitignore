@@ -1,3 +1,14 @@
 .venv
 mlruns/
 artifacts/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store
